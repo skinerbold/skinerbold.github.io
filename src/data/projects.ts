@@ -24,7 +24,7 @@ export const projects = [
       website: 'https://cruniversitario.vercel.app',
     },
     featured: false,
-    moreWorkOrder: 5,
+    moreWorkOrder: 7,
   },
   {
     slug: 'professor-krambeek',
@@ -48,7 +48,7 @@ export const projects = [
       website: 'https://krambeck.netlify.app',
     },
     featured: false,
-    moreWorkOrder: 7,
+    moreWorkOrder: 9,
   },
   {
     slug: 'plataforma-educacional',
@@ -72,7 +72,7 @@ export const projects = [
       website: 'https://pedromendes.github.io/ironhack-project1-craze-maze/index.html',
     },
     featured: false,
-    moreWorkOrder: 9,
+    moreWorkOrder: 11,
   },
   {
     slug: 'portal-ana-fonseca',
@@ -96,7 +96,7 @@ export const projects = [
       website: 'https://profanafonseca.netlify.app/',
     },
     featured: false,
-    moreWorkOrder: 8,
+    moreWorkOrder: 10,
   },
   {
     slug: 'signal-forge',
@@ -121,7 +121,7 @@ export const projects = [
       website: 'https://signalforge.streamlit.app',
     },
     featured: false,
-    moreWorkOrder: 6,
+    moreWorkOrder: 8,
   },
   {
     slug: 'analisador-bombas',
@@ -145,7 +145,24 @@ export const projects = [
       github: 'https://github.com/skinerbold/Graficos_Bomba_d-agua',
     },
     featured: true,
-    featuredOrder: 4,
+    featuredOrder: 6,
+  },
+  {
+    slug: 'sintonia-futebol-show',
+    title: 'Sintonia Futebol Show',
+    shortDescription:
+      'Plataforma oficial, em desenvolvimento, de um evento inédito no Rio de Janeiro que reúne futebol, música, entretenimento e personalidades em uma experiência digital moderna e imersiva.',
+    image: {
+      src: 'images/projects/sintonia-futebol-show.png',
+      alt: 'Página inicial do Sintonia Futebol Show',
+      width: 1884,
+      height: 843,
+    },
+    links: {
+      website: 'https://sintonia-futebol-show.duckdns.org/',
+    },
+    featured: true,
+    featuredOrder: 2,
   },
   {
     slug: 'derico-music-truck',
@@ -162,7 +179,24 @@ export const projects = [
       website: 'https://music-truck-derico.vercel.app/',
     },
     featured: true,
-    featuredOrder: 2,
+    featuredOrder: 3,
+  },
+  {
+    slug: 'areias-sagradas',
+    title: 'Areias Sagradas — 100 anos do Futebol nas Areias',
+    shortDescription:
+      'Projeto cultural e documental sobre os 100 anos do futebol nas areias do Rio de Janeiro, com pesquisa histórica e documental, memória e patrimônio cultural para construir um documentário sobre futebol, cultura e pertencimento.',
+    image: {
+      src: 'images/projects/areias-sagradas.png',
+      alt: 'Página inicial do projeto Areias Sagradas',
+      width: 1853,
+      height: 865,
+    },
+    links: {
+      website: 'https://areiassagradas.netlify.app/',
+    },
+    featured: true,
+    featuredOrder: 4,
   },
   {
     slug: 'conexoes-sociologicas',
@@ -179,7 +213,7 @@ export const projects = [
       website: 'https://conexoes-sociologicas.vercel.app/',
     },
     featured: true,
-    featuredOrder: 3,
+    featuredOrder: 5,
   },
   {
     slug: 'larmap',
